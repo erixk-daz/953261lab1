@@ -25,7 +25,7 @@ console.log(cheapestAvailable(menu));
 
 // TODO (Part D): print the result of your own function (see the lab sheet).
 // Task 11 — own function
-export function cheapestAvailable(menu) {
+ function cheapestAvailable(menu) {
   const available = menu.filter((item) => item.available);
   const prices = available.map((item) => item.price);
   const lowest = Math.min(...prices);

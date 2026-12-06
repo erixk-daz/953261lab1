@@ -109,3 +109,9 @@ export function namesByCategory(menu) {
   );
 }
 
+
+export function cheapestAvailable(menu) {
+  const available = menu.filter((item) => item.available);
+  const sorted = [...available].sort((a, b) => a.price - b.price);
+  return sorted[0]?.name;
+}
