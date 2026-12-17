@@ -16,14 +16,15 @@ app.get("/api/hello", (req, res) => {
 });
 
 // Task 1: serve the public page and assets.
-app.use(express.static(fileURLToPath(new URL("./public", import.meta.url))));
+app.use(express.static(new URL("./public", import.meta.url).pathname));
 // Task 5a: parse JSON bodies before routes that read req.body.
 app.use(express.json());
 
 // Task 2
-app.get("/api/shop", (req, res) => res.json(shop));
-
-// Task 3
+app.get("/api/shop", (req, res) => {
+  res.json(shop);
+});
+// // Task 3
 app.get("/api/menu", (req, res) => {
   const { category } = req.query;
   res.json(category ? menu.filter((item) => item.category === category) : menu);
@@ -35,6 +36,8 @@ app.get("/api/menu/:id", (req, res) => {
   if (!item) return res.status(404).json({ error: `No menu item with id ${req.params.id}` });
   res.json(item);
 });
+
+
 
 // Task 5b
 app.post("/api/orders", (req, res) => {

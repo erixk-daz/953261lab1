@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | _Zwe Satt Aung_ |
+| **Nickname** | _Erick |
+| **Student ID** | 692115514 |
 | **Section** | 701 |
 
 ## How to run
@@ -28,16 +28,16 @@ npm start
 | `POST /api/orders` | 201, saved order; 400 for invalid item or quantity |
 | `GET /api/orders` | 200, all saved orders |
 | Other `/api` paths | 404, JSON error |
-| `DELETE /api/orders/:id` | To complete for the solo Task 8 |
+| `DELETE /api/orders/:id` | 204 if deleted; 404 if the order is unknown|
 
 ## Screenshot
 
-Take a screenshot after ordering two items and save it as `screenshot.png` in this folder.
+![alt text](<Screenshot 2569-12-17 at 16.29.35-1.png>)
 
 ## What I learned today
 
 _In your own words: what is the difference between 400 and 404? Why are your orders gone after a restart?_
 
 ## AI-use statement
+i used it to understand everything
 
-Used OpenAI Codex to help fix the Part B warm-up and implement Tasks 1–7. Task 8 remains for me to complete and explain.
