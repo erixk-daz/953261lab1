@@ -1,0 +1,19 @@
+:root { color: #1d2b24; background: #fafbf8; font: 16px/1.5 system-ui, "Segoe UI", sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.wrap { width: min(820px, calc(100% - 32px)); margin-inline: auto; }
+header { background: #173a2e; color: #fff; padding: 24px 0; }
+header h1 { margin: 0; font-size: 2rem; }
+header p { margin: 2px 0; color: #d8e5dd; }
+header a { color: #fff; }
+main { padding: 22px 0; }
+h2 { color: #173a2e; margin: 14px 0 8px; }
+.menu, .orders { list-style: none; margin: 0; padding: 0; }
+.menu li, .orders li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #e2e7e2; }
+.item-name { flex: 1; }
+.price { color: #397d52; font-weight: 700; white-space: nowrap; }
+button { border: 0; border-radius: 8px; padding: 8px 14px; background: #43865b; color: #fff; cursor: pointer; font: inherit; }
+button:disabled { background: #e6e9e6; color: #69716b; cursor: not-allowed; }
+button.cancel { color: #8d4545; background: #fff; border: 1px solid #c98b8b; }
+.total { text-align: right; font-size: 1.1rem; }
+footer { padding: 18px 0 28px; text-align: center; color: #7e8881; font-size: .9rem; }
