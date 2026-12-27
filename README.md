@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | _Zwe Satt Aung_ |
+| **Nickname** |  Erick |
+| **Student ID** | 692115514 |
 | **Section** | 701 |
 
 ## How to run
@@ -27,12 +27,11 @@ npm start        # http://localhost:3000   (stop with Ctrl + C)
 
 _Take a screenshot of your /menu page: save it as `screenshot.png` in lab05 and it shows here._
 
-![My Kad Café menu page](screenshot.png)
+![My Kad Café menu page](/Users/erixk/Desktop/Screenshot 2569-12-27 at 15.01.21.png)
 
 ## What I learned today
 
 _Write 2–3 sentences in your own words: what is the difference between `<% %>`, `<%= %>` and `<%- %>`? Why do we use partials?_
 
 ## AI-use statement
-
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+i used au to understand these code
